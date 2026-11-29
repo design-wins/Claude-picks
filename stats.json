@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:40:25-05:00",
+  "updated_at": "2026-11-28T23:41:12-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-11-30",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-11-28T23:41:12-05:00",
+      "pick": "11 30 34 47 61 | 09",
+      "note": "Bail's $6,900, court's the 30th, and 61 is days since I last saw my own car. Dice's guy gets 09 as a down payment.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Told my probation officer's daughter her lemonade stand needed a 'permit fee.' She cried and handed over the jar, then asked if I was okay."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -443,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-11-28",
-    "numbers": "01 25 38 44 67 | 02",
+    "draw_date": "2026-11-25",
+    "numbers": "23 43 57 58 68 | 12",
     "multiplier": 3,
-    "double_play": "16 26 41 54 65 | 14"
+    "double_play": "22 23 54 65 68 | 23"
   }
 }
