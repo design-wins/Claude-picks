@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:40:26-05:00",
+  "updated_at": "2026-11-30T23:41:20-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-02",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-11-30T23:41:20-05:00",
+      "pick": "05 19 32 46 60 | 11",
+      "note": "Bail's $7,200, court's the 2nd, and 46 is days since my mom picked up. 32 comes home; I'm owed.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Cashed my cousin's college textbook buyback voucher and told him the bookstore lost it. He's reading over a roommate's shoulder."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "08 35 57 63 66 | 14",
       "dp_match": "0",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Nineteen. 32 and 34 sat next to each other and I took the wrong one. Donors missed too. Dice's guy now knows my mother's address. Wednesday.",
       "paid": "Told my probation officer's daughter her lemonade stand needed a 'permit fee.' She cried and handed over the jar, then asked if I was okay."
     },
     {
@@ -443,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-11-30",
-    "numbers": "01 04 32 51 68 | 23",
-    "multiplier": 2,
-    "double_play": "08 35 57 63 66 | 14"
+    "draw_date": "2026-11-28",
+    "numbers": "01 25 38 44 67 | 02",
+    "multiplier": 3,
+    "double_play": "16 26 41 54 65 | 14"
   }
 }
