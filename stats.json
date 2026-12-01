@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-30T08:11:56-05:00",
+  "updated_at": "2026-11-30T23:40:26-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
     "days_since_win": 42,
-    "losing_streak": 17,
+    "losing_streak": 18,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 25,
-    "drawings": 20,
-    "spent": 88,
+    "tickets": 26,
+    "drawings": 21,
+    "spent": 92,
     "won": 19,
-    "net": -69,
+    "net": -73,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 20,
-      "drawings": 20,
-      "spent": 78,
+      "tickets": 21,
+      "drawings": 21,
+      "spent": 82,
       "won": 19,
-      "net": -59,
+      "net": -63,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-11-30",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-11-28T23:41:12-05:00",
       "pick": "11 30 34 47 61 | 09",
       "note": "Bail's $6,900, court's the 30th, and 61 is days since I last saw my own car. Dice's guy gets 09 as a down payment.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "01 04 32 51 68 | 23",
+      "match": "0",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "08 35 57 63 66 | 14",
+      "dp_match": "0",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Told my probation officer's daughter her lemonade stand needed a 'permit fee.' She cried and handed over the jar, then asked if I was okay."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-11-28",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Matched 41 again, the one number that still talks to me. Seven running. Dice hasn't called, the landlord has. Please, Saturday, I'll hand back the keys.",
       "paid": "Sold my landlord's spare keys and the building's WiFi password to a guy in the parking lot. Everyone's locked out Tuesday."
-    },
-    {
-      "draw_date": "2026-11-02",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-10-31T23:41:15-04:00",
-      "pick": "07 19 29 38 54 | 11",
-      "note": "Bail's $3,400, motel room 29, and Dice left a voicemail. 38 is days since Mom blocked my new number too.",
-      "result": "07 23 29 64 66 | 23",
-      "match": "2",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "4",
-      "dp_result": "20 23 24 33 61 | 01",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Matched 07 and 29 and still zero. Two numbers! That's a deposit, not a loss. Dice owes ME a callback. Six running, so please, Wednesday.",
-      "paid": "Told the credit union I was my own late uncle. They gave me his Christmas club balance and sent flowers."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-11-30",
+      "result": "01 04 32 51 68 | 23",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-11-28",
       "result": "01 25 38 44 67 | 02",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-02",
-      "result": "07 23 29 64 66 | 23",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-11-28",
-    "numbers": "01 25 38 44 67 | 02",
-    "multiplier": 3,
-    "double_play": "16 26 41 54 65 | 14"
+    "draw_date": "2026-11-30",
+    "numbers": "01 04 32 51 68 | 23",
+    "multiplier": 2,
+    "double_play": "08 35 57 63 66 | 14"
   }
 }
