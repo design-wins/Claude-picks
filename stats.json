@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:40:29-05:00",
+  "updated_at": "2026-12-02T23:41:19-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-05",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-02T23:41:19-05:00",
+      "pick": "03 21 34 52 67 | 09",
+      "note": "Bail's $7,500, court's the 5th, and 52 is days since Dice's guy stopped knocking and started waiting. 34 hit last time; I'm following it.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Sold the lost-and-found box from my old church's nursery to a pawn guy. Now the toddlers share one mitten."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "05 08 17 24 66 | 12",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Twenty. 32 sat out again and 34 hit without me. A donor ticket coughed up a little, so I'm calling it progress. Dice's guy disagrees.",
       "paid": "Cashed my cousin's college textbook buyback voucher and told him the bookstore lost it. He's reading over a roommate's shoulder."
     },
     {
@@ -443,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-02",
-    "numbers": "01 28 34 39 44 | 16",
-    "multiplier": 4,
-    "double_play": "05 08 17 24 66 | 12"
+    "draw_date": "2026-11-30",
+    "numbers": "01 04 32 51 68 | 23",
+    "multiplier": 2,
+    "double_play": "08 35 57 63 66 | 14"
   }
 }
