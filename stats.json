@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-02T08:10:08-05:00",
+  "updated_at": "2026-12-02T23:40:29-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
     "days_since_win": 44,
-    "losing_streak": 18,
+    "losing_streak": 19,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 26,
-    "drawings": 21,
-    "spent": 92,
+    "tickets": 27,
+    "drawings": 22,
+    "spent": 96,
     "won": 19,
-    "net": -73,
+    "net": -77,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 21,
-      "drawings": 21,
-      "spent": 82,
+      "tickets": 22,
+      "drawings": 22,
+      "spent": 86,
       "won": 19,
-      "net": -63,
+      "net": -67,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-02",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-11-30T23:41:20-05:00",
       "pick": "05 19 32 46 60 | 11",
       "note": "Bail's $7,200, court's the 2nd, and 46 is days since my mom picked up. 32 comes home; I'm owed.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "01 28 34 39 44 | 16",
+      "match": "0",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "4",
+      "dp_result": "05 08 17 24 66 | 12",
+      "dp_match": "1",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Cashed my cousin's college textbook buyback voucher and told him the bookstore lost it. He's reading over a roommate's shoulder."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-11-30",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Zero, and the Double Play too. Eight running. The landlord's lawyer has my forwarding address now. Please, Monday, I'll sell Dice's dog.",
       "paid": "Sold my cousin's wedding gift registry list to a scam call center. Her toaster is now in Ohio."
-    },
-    {
-      "draw_date": "2026-11-04",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-02T23:31:26-05:00",
-      "pick": "03 12 27 41 59 | 08",
-      "note": "Bail's $3,600, motel room 12, and 41 is how many days since Dice said 'sir, you need to leave.' 27 is Mom's voicemail box, full.",
-      "result": "15 34 41 53 56 | 21",
-      "match": "1",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "03 06 23 58 65 | 15",
-      "dp_match": "1",
-      "dp_prize": "0",
-      "reaction": "Matched 41 again, the one number that still talks to me. Seven running. Dice hasn't called, the landlord has. Please, Saturday, I'll hand back the keys.",
-      "paid": "Sold my landlord's spare keys and the building's WiFi password to a guy in the parking lot. Everyone's locked out Tuesday."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-02",
+      "result": "01 28 34 39 44 | 16",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-11-30",
       "result": "01 04 32 51 68 | 23",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-04",
-      "result": "15 34 41 53 56 | 21",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-11-30",
-    "numbers": "01 04 32 51 68 | 23",
-    "multiplier": 2,
-    "double_play": "08 35 57 63 66 | 14"
+    "draw_date": "2026-12-02",
+    "numbers": "01 28 34 39 44 | 16",
+    "multiplier": 4,
+    "double_play": "05 08 17 24 66 | 12"
   }
 }
