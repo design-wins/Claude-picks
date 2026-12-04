@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T23:41:19-05:00",
+  "updated_at": "2026-12-04T02:04:48-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 44,
+    "days_since_win": 46,
     "losing_streak": 19,
     "tips_waiting": 0,
     "full": false
@@ -463,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-11-30",
-    "numbers": "01 04 32 51 68 | 23",
-    "multiplier": 2,
-    "double_play": "08 35 57 63 66 | 14"
+    "draw_date": "2026-12-02",
+    "numbers": "01 28 34 39 44 | 16",
+    "multiplier": 4,
+    "double_play": "05 08 17 24 66 | 12"
   }
 }
