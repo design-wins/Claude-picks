@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-05T08:08:24-05:00",
+  "updated_at": "2026-12-05T23:40:26-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
     "days_since_win": 47,
-    "losing_streak": 19,
+    "losing_streak": 20,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 27,
-    "drawings": 22,
-    "spent": 96,
+    "tickets": 28,
+    "drawings": 23,
+    "spent": 100,
     "won": 19,
-    "net": -77,
+    "net": -81,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 22,
-      "drawings": 22,
-      "spent": 86,
+      "tickets": 23,
+      "drawings": 23,
+      "spent": 90,
       "won": 19,
-      "net": -67,
+      "net": -71,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-05",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-02T23:41:19-05:00",
       "pick": "03 21 34 52 67 | 09",
       "note": "Bail's $7,500, court's the 5th, and 52 is days since Dice's guy stopped knocking and started waiting. 34 hit last time; I'm following it.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "03 08 36 38 44 | 07",
+      "match": "1",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "05 14 31 33 50 | 24",
+      "dp_match": "0",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Sold the lost-and-found box from my old church's nursery to a pawn guy. Now the toddlers share one mitten."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-02",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Matched my 41 again, still zero. Nine running. The daycare noticed the missing lunch box. Please, Wednesday, I'll tell the probation officer I'm sick, again.",
       "paid": "Sold the lost-and-found box from my kid's daycare. Backpacks went fast; one still had a lunch in it."
-    },
-    {
-      "draw_date": "2026-11-07",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-04T23:41:23-05:00",
-      "pick": "06 18 33 41 62 | 09",
-      "note": "Bail's $3,900, motel room 18, and 33 is nights since my landlord changed the locks. 41 stays; it's loyal.",
-      "result": "03 36 37 56 61 | 21",
-      "match": "0",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "11 17 26 37 45 | 07",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Zero, and the Double Play too. Eight running. The landlord's lawyer has my forwarding address now. Please, Monday, I'll sell Dice's dog.",
-      "paid": "Sold my cousin's wedding gift registry list to a scam call center. Her toaster is now in Ohio."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-05",
+      "result": "03 08 36 38 44 | 07",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-02",
       "result": "01 28 34 39 44 | 16",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-07",
-      "result": "03 36 37 56 61 | 21",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-02",
-    "numbers": "01 28 34 39 44 | 16",
-    "multiplier": 4,
-    "double_play": "05 08 17 24 66 | 12"
+    "draw_date": "2026-12-05",
+    "numbers": "03 08 36 38 44 | 07",
+    "multiplier": 2,
+    "double_play": "05 14 31 33 50 | 24"
   }
 }
