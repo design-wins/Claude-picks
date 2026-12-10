@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:40:25-05:00",
+  "updated_at": "2026-12-09T23:41:14-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-12",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-09T23:41:14-05:00",
+      "pick": "04 18 33 47 61 | 09",
+      "note": "Bail's $8,400, court's the 12th, and 33 is days since my mom picked up. 47 hit last time; I'm taking it back.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Told the hospice volunteers I'd hold the donation jar during a bathroom break. Grandpa's nurse now brings her own snacks."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "12 14 18 39 47 | 12",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Twenty-three. 46 and 47 both hit and I played 45, a whole life one step left. A donor ticket nibbled. Dice's guy knows my mom's maiden name now.",
       "paid": "Sold my neighbor's emotional-support parrot to a guy in a van. Her answering machine now just says my name, sadly."
     },
     {
@@ -443,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-09",
-    "numbers": "11 19 46 47 60 | 05",
-    "multiplier": 2,
-    "double_play": "12 14 18 39 47 | 12"
+    "draw_date": "2026-12-07",
+    "numbers": "03 06 19 60 69 | 19",
+    "multiplier": 3,
+    "double_play": "12 15 33 38 41 | 20"
   }
 }
