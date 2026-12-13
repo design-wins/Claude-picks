@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:40:27-05:00",
+  "updated_at": "2026-12-12T23:41:13-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-14",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-12T23:41:13-05:00",
+      "pick": "07 21 33 52 64 | 13",
+      "note": "Bail's $8,700, court's the 14th, and 52 is days since my mom picked up. 33 keeps showing up; I'm keeping it.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Pawned the church bake-sale cash box, then ate the last lemon bar in front of the pastor. He thanked me for coming."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "09 31 33 44 49 | 11",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Twenty-four. 33 hit and I played it, but not with the right four friends. A donor ticket nibbled. Dice's guy is now cc'ing my mother.",
       "paid": "Told the hospice volunteers I'd hold the donation jar during a bathroom break. Grandpa's nurse now brings her own snacks."
     },
     {
@@ -443,9 +463,9 @@
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-12",
-    "numbers": "19 33 51 54 55 | 25",
+    "draw_date": "2026-12-09",
+    "numbers": "11 19 46 47 60 | 05",
     "multiplier": 2,
-    "double_play": "09 31 33 44 49 | 11"
+    "double_play": "12 14 18 39 47 | 12"
   }
 }
