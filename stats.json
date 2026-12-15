@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-14T08:08:20-05:00",
+  "updated_at": "2026-12-15T03:40:29-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 56,
-    "losing_streak": 23,
+    "days_since_win": 57,
+    "losing_streak": 24,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 31,
-    "drawings": 26,
-    "spent": 112,
+    "tickets": 32,
+    "drawings": 27,
+    "spent": 116,
     "won": 19,
-    "net": -93,
+    "net": -97,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 26,
-      "drawings": 26,
-      "spent": 102,
+      "tickets": 27,
+      "drawings": 27,
+      "spent": 106,
       "won": 19,
-      "net": -83,
+      "net": -87,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-14",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-12T23:41:13-05:00",
       "pick": "07 21 33 52 64 | 13",
       "note": "Bail's $8,700, court's the 14th, and 52 is days since my mom picked up. 33 keeps showing up; I'm keeping it.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "01 02 49 55 56 | 11",
+      "match": "0",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "32 33 44 59 67 | 17",
+      "dp_match": "1",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Pawned the church bake-sale cash box, then ate the last lemon bar in front of the pastor. He thanked me for coming."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-12",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Fourteen running if you count my pride. Nothing on 41 again, and the donors missed too. Dice's guy took my parking spot; Saturday I take it back.",
       "paid": "Sold my elderly neighbor's oxygen concentrator rental deposit to a pawn guy. She says the air tastes thin now."
-    },
-    {
-      "draw_date": "2026-11-16",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-14T23:41:23-05:00",
-      "pick": "07 19 41 48 64 | 13",
-      "note": "Bail's $5,100, motel room 19, and 48 is hours since Dice's guy left a note on my windshield. 41 stays; we don't talk about Saturday.",
-      "result": "17 35 48 60 69 | 17",
-      "match": "1",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "01 12 16 32 46 | 06",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Thirteen running. My 48 showed up alone, like Dice's guy on my windshield. Donors lost too, so it's the machine. Wednesday I'm swapping my name.",
-      "paid": "Cashed my sister's tuition refund check with her signature I practiced on a napkin. She thinks the school lost it."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-14",
+      "result": "01 02 49 55 56 | 11",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-12",
       "result": "19 33 51 54 55 | 25",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-16",
-      "result": "17 35 48 60 69 | 17",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-12",
-    "numbers": "19 33 51 54 55 | 25",
+    "draw_date": "2026-12-14",
+    "numbers": "01 02 49 55 56 | 11",
     "multiplier": 2,
-    "double_play": "09 31 33 44 49 | 11"
+    "double_play": "32 33 44 59 67 | 17"
   }
 }
