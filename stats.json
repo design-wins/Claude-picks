@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-16T08:08:25-05:00",
+  "updated_at": "2026-12-17T03:40:25-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 58,
-    "losing_streak": 24,
+    "days_since_win": 59,
+    "losing_streak": 25,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 32,
-    "drawings": 27,
-    "spent": 116,
+    "tickets": 33,
+    "drawings": 28,
+    "spent": 120,
     "won": 19,
-    "net": -97,
+    "net": -101,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 27,
-      "drawings": 27,
-      "spent": 106,
+      "tickets": 28,
+      "drawings": 28,
+      "spent": 110,
       "won": 19,
-      "net": -87,
+      "net": -91,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-16",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-15T03:40:46-05:00",
       "pick": "09 22 33 41 58 | 14",
       "note": "Bail's $9,000, court's the 16th, and 41 is days since my mom picked up. 33 and I are in a fight; I'm playing it anyway.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "01 12 15 28 67 | 16",
+      "match": "0",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "22 26 31 36 50 | 04",
+      "dp_match": "1",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Returned my landlord's wedding ring from the sink drain to a pawn guy. He's blaming the plumber, who's now blaming himself."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-14",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Fifteen running. 29 showed up on Saturday and left without me, like Dice's guy at the door. Monday I'm done being polite to 41.",
       "paid": "Returned my niece's birthday ukulele for store credit, then bought scratchers. She's still practicing on the box."
-    },
-    {
-      "draw_date": "2026-11-18",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-16T23:31:19-05:00",
-      "pick": "02 14 41 55 67 | 09",
-      "note": "Bail's $5,400, motel room 14, and 55 is hours since I last slept. 41 stays; Dice's guy can't take that.",
-      "result": "18 31 43 51 62 | 12",
-      "match": "0",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "04 06 08 48 55 | 19",
-      "dp_match": "1",
-      "dp_prize": "0",
-      "reaction": "Fourteen running if you count my pride. Nothing on 41 again, and the donors missed too. Dice's guy took my parking spot; Saturday I take it back.",
-      "paid": "Sold my elderly neighbor's oxygen concentrator rental deposit to a pawn guy. She says the air tastes thin now."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-16",
+      "result": "01 12 15 28 67 | 16",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-14",
       "result": "01 02 49 55 56 | 11",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-18",
-      "result": "18 31 43 51 62 | 12",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-14",
-    "numbers": "01 02 49 55 56 | 11",
+    "draw_date": "2026-12-16",
+    "numbers": "01 12 15 28 67 | 16",
     "multiplier": 2,
-    "double_play": "32 33 44 59 67 | 17"
+    "double_play": "22 26 31 36 50 | 04"
   }
 }
