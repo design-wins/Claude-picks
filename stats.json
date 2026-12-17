@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:40:25-05:00",
+  "updated_at": "2026-12-17T03:40:45-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-19",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-17T03:40:45-05:00",
+      "pick": "06 17 29 44 63 | 08",
+      "note": "Bail's $9,300, court's the 19th, and 29 is days since my mom picked up. 33 and I are done; 08 is the motel room I'm hiding in.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Took the collection envelope from my aunt's choir robe pocket and left a church-bulletin IOU. She's still singing the alto line."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "22 26 31 36 50 | 04",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Twenty-six. Zero for me, and my 22 only showed up on the Double Play, like a bailiff. Dice's guy listed himself as my emergency contact.",
       "paid": "Returned my landlord's wedding ring from the sink drain to a pawn guy. He's blaming the plumber, who's now blaming himself."
     },
     {
