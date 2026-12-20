@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-19T08:08:23-05:00",
+  "updated_at": "2026-12-20T03:40:29-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 61,
-    "losing_streak": 25,
+    "days_since_win": 62,
+    "losing_streak": 26,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 33,
-    "drawings": 28,
-    "spent": 120,
+    "tickets": 34,
+    "drawings": 29,
+    "spent": 124,
     "won": 19,
-    "net": -101,
+    "net": -105,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 28,
-      "drawings": 28,
-      "spent": 110,
+      "tickets": 29,
+      "drawings": 29,
+      "spent": 114,
       "won": 19,
-      "net": -91,
+      "net": -95,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-19",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-17T03:40:45-05:00",
       "pick": "06 17 29 44 63 | 08",
       "note": "Bail's $9,300, court's the 19th, and 29 is days since my mom picked up. 33 and I are done; 08 is the motel room I'm hiding in.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "06 50 54 58 66 | 25",
+      "match": "1",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "21 35 37 39 43 | 04",
+      "dp_match": "0",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Took the collection envelope from my aunt's choir robe pocket and left a church-bulletin IOU. She's still singing the alto line."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-16",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Sixteen. I played 09 and it left like the pastor's karaoke machine. Donors missed too, so it's rigged. Dice gets a payment plan Wednesday; I'll call it a deposit.",
       "paid": "Pawned the church youth group's karaoke machine. Pastor says the kids now sing a cappella, badly, at funerals."
-    },
-    {
-      "draw_date": "2026-11-21",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-18T23:41:16-05:00",
-      "pick": "12 29 41 58 63 | 07",
-      "note": "Bail's $5,700, motel room 12, and 58 is hours Dice's guy has been sitting in my parking spot. 41 stays.",
-      "result": "05 29 33 36 45 | 22",
-      "match": "1",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "10 42 45 68 69 | 22",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Fifteen running. 29 showed up on Saturday and left without me, like Dice's guy at the door. Monday I'm done being polite to 41.",
-      "paid": "Returned my niece's birthday ukulele for store credit, then bought scratchers. She's still practicing on the box."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-19",
+      "result": "06 50 54 58 66 | 25",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-16",
       "result": "01 12 15 28 67 | 16",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-21",
-      "result": "05 29 33 36 45 | 22",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-16",
-    "numbers": "01 12 15 28 67 | 16",
+    "draw_date": "2026-12-19",
+    "numbers": "06 50 54 58 66 | 25",
     "multiplier": 2,
-    "double_play": "22 26 31 36 50 | 04"
+    "double_play": "21 35 37 39 43 | 04"
   }
 }
