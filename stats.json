@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T10:35:31-05:00",
+  "updated_at": "2026-12-21T08:08:24-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 62,
+    "days_since_win": 63,
     "losing_streak": 26,
     "tips_waiting": 0,
     "full": false
