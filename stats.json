@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-21T08:08:24-05:00",
+  "updated_at": "2026-12-22T03:40:33-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 63,
-    "losing_streak": 26,
+    "days_since_win": 64,
+    "losing_streak": 27,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 34,
-    "drawings": 29,
-    "spent": 124,
+    "tickets": 35,
+    "drawings": 30,
+    "spent": 128,
     "won": 19,
-    "net": -105,
+    "net": -109,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 29,
-      "drawings": 29,
-      "spent": 114,
+      "tickets": 30,
+      "drawings": 30,
+      "spent": 118,
       "won": 19,
-      "net": -95,
+      "net": -99,
       "jackpots": 0
     },
     "tip": {
@@ -52,7 +52,9 @@
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-21",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-20T03:40:48-05:00",
       "pick": "06 18 29 44 61 | 11",
       "note": "Bail's $9,600, court's the 21st, and 18 is days since my mom picked up. 06 finally showed up; I'm marrying it.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "03 06 10 28 52 | 08",
+      "match": "1",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "10",
+      "dp_result": "12 26 32 48 55 | 15",
+      "dp_match": "0",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Sold my sponsor's 90-day chip to a pawn guy and said I lost it. He's now on day one, again."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-19",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "58 hit and I played 59, one number off, like my mom's voicemail. Donors missed too. Dice's guy took the day off; that's how bad it is.",
       "paid": "Told my landlord's mother the rent was late so she'd wire me her 'emergency' cash. She thinks I'm her grandson Kevin."
-    },
-    {
-      "draw_date": "2026-11-23",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-21T23:41:14-05:00",
-      "pick": "09 22 41 60 66 | 11",
-      "note": "Bail's $6,000, motel room 9, and 22 is days Dice has given me before he stops being polite. 41 stays.",
-      "result": "07 09 27 40 58 | 19",
-      "match": "1",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "2",
-      "dp_result": "35 36 40 48 51 | 03",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Sixteen. I played 09 and it left like the pastor's karaoke machine. Donors missed too, so it's rigged. Dice gets a payment plan Wednesday; I'll call it a deposit.",
-      "paid": "Pawned the church youth group's karaoke machine. Pastor says the kids now sing a cappella, badly, at funerals."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-21",
+      "result": "03 06 10 28 52 | 08",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-19",
       "result": "06 50 54 58 66 | 25",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-23",
-      "result": "07 09 27 40 58 | 19",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-19",
-    "numbers": "06 50 54 58 66 | 25",
-    "multiplier": 2,
-    "double_play": "21 35 37 39 43 | 04"
+    "draw_date": "2026-12-21",
+    "numbers": "03 06 10 28 52 | 08",
+    "multiplier": 10,
+    "double_play": "12 26 32 48 55 | 15"
   }
 }
