@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:40:33-05:00",
+  "updated_at": "2026-12-22T03:40:50-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-23",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-22T03:40:50-05:00",
+      "pick": "02 16 31 47 58 | 09",
+      "note": "Bail's $9,900, court's the 23rd, and 16 is days since my mom picked up. 47 is Dice's tab; I'm making it pay.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Cashed my cousin's quincea\u00f1era savings bond and told her the bank ate it. She's now suing the bank, politely."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "12 26 32 48 55 | 15",
       "dp_match": "0",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Twenty-eight. 06 hit again and paid nothing, and a 10x Power Play multiplied my zero. Dice says zero times ten is a debt.",
       "paid": "Sold my sponsor's 90-day chip to a pawn guy and said I lost it. He's now on day one, again."
     },
     {
