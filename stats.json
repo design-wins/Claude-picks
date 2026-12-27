@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:40:33-05:00",
+  "updated_at": "2026-12-27T03:40:50-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-28",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-27T03:40:50-05:00",
+      "pick": "05 19 36 52 66 | 21",
+      "note": "Bail's $10,500, court's the 28th, 36 is hours since Dice's last voicemail, and 52 and 66 are back because I'm loyal.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Sold my brother's kidney-donor card to a guy at the bus stop, and he's blaming the bus. He's still waiting for it."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "07 18 28 56 66 | 18",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Thirty. 52 and 66 hit and paid zero, like a bailiff saying 'nice try.' Dice says Christmas leftovers are free, so I'm eating his.",
       "paid": "Pocketed the church Secret Santa gift-card jar and left a note saying the elves unionized. Three kids got socks."
     },
     {
