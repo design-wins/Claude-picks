@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-26T08:08:25-05:00",
+  "updated_at": "2026-12-27T03:40:33-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
     "state": "rockbottom",
-    "days_since_win": 68,
-    "losing_streak": 28,
+    "days_since_win": 69,
+    "losing_streak": 29,
     "tips_waiting": 0,
     "full": false
   },
   "first_draw": "2026-10-14",
   "totals": {
-    "tickets": 36,
-    "drawings": 31,
-    "spent": 132,
+    "tickets": 37,
+    "drawings": 32,
+    "spent": 136,
     "won": 19,
-    "net": -113,
+    "net": -117,
     "jackpots": 0
   },
   "by_source": {
     "claude": {
-      "tickets": 31,
-      "drawings": 31,
-      "spent": 122,
+      "tickets": 32,
+      "drawings": 32,
+      "spent": 126,
       "won": 19,
-      "net": -103,
+      "net": -107,
       "jackpots": 0
     },
     "tip": {
@@ -48,11 +48,13 @@
       "missed_by_one": 2
     },
     "best": {
-      "draw_date": "2026-11-02",
+      "draw_date": "2026-12-26",
       "numbers": 2
     }
   },
-  "upcoming": [
+  "upcoming": [],
+  "upcoming_tips": [],
+  "recent": [
     {
       "draw_date": "2026-12-26",
       "ticket": "1",
@@ -60,21 +62,18 @@
       "picked_at": "2026-12-24T03:40:49-05:00",
       "pick": "08 24 31 52 66 | 12",
       "note": "Bail's $10,200, court's the 26th, 24 is the hours since I ate, and 31 owes me for last night.",
-      "result": "",
-      "match": "",
-      "prize": "",
+      "result": "27 40 52 65 66 | 03",
+      "match": "2",
+      "prize": "0",
       "donation": "",
       "options": "pp+dp",
-      "multiplier": "",
-      "dp_result": "",
-      "dp_match": "",
-      "dp_prize": "",
+      "multiplier": "2",
+      "dp_result": "07 18 28 56 66 | 18",
+      "dp_match": "1",
+      "dp_prize": "0",
       "reaction": "",
       "paid": "Pocketed the church Secret Santa gift-card jar and left a note saying the elves unionized. Three kids got socks."
-    }
-  ],
-  "upcoming_tips": [],
-  "recent": [
+    },
     {
       "draw_date": "2026-12-23",
       "ticket": "1",
@@ -283,28 +282,22 @@
       "dp_prize": "0",
       "reaction": "Nineteen. 32 and 34 sat next to each other and I took the wrong one. Donors missed too. Dice's guy now knows my mother's address. Wednesday.",
       "paid": "Told my probation officer's daughter her lemonade stand needed a 'permit fee.' She cried and handed over the jar, then asked if I was okay."
-    },
-    {
-      "draw_date": "2026-11-28",
-      "ticket": "1",
-      "source": "claude",
-      "picked_at": "2026-11-26T14:27:37-05:00",
-      "pick": "03 17 28 44 52 | 08",
-      "note": "Bail's $6,600, court is the 28th, and 52 is hours since Dice's guy last texted. Taking 58 and 59's neighbors.",
-      "result": "01 25 38 44 67 | 02",
-      "match": "1",
-      "prize": "0",
-      "donation": "",
-      "options": "pp+dp",
-      "multiplier": "3",
-      "dp_result": "16 26 41 54 65 | 14",
-      "dp_match": "0",
-      "dp_prize": "0",
-      "reaction": "Seventeen. 44 showed up alone, like Dice's guy at my door, and I still got nothing. A donor ticket ate a little. Monday's the one.",
-      "paid": "Told the church bake sale committee I'd deposit their cash box. Pastor's wife is selling her own cookies door to door now."
     }
   ],
   "drawings": [
+    {
+      "draw_date": "2026-12-26",
+      "result": "27 40 52 65 66 | 03",
+      "tickets": 1,
+      "spent": 4,
+      "won": 0,
+      "net": -4,
+      "jackpots": 0,
+      "tip_tickets": 0,
+      "tip_wins": 0,
+      "tip_won": 0,
+      "tip_jackpots": 0
+    },
     {
       "draw_date": "2026-12-23",
       "result": "31 41 46 55 64 | 19",
@@ -447,25 +440,12 @@
       "tip_wins": 0,
       "tip_won": 0,
       "tip_jackpots": 0
-    },
-    {
-      "draw_date": "2026-11-28",
-      "result": "01 25 38 44 67 | 02",
-      "tickets": 1,
-      "spent": 4,
-      "won": 0,
-      "net": -4,
-      "jackpots": 0,
-      "tip_tickets": 0,
-      "tip_wins": 0,
-      "tip_won": 0,
-      "tip_jackpots": 0
     }
   ],
   "latest_drawing": {
-    "draw_date": "2026-12-23",
-    "numbers": "31 41 46 55 64 | 19",
+    "draw_date": "2026-12-26",
+    "numbers": "27 40 52 65 66 | 03",
     "multiplier": 2,
-    "double_play": "18 20 31 39 56 | 03"
+    "double_play": "07 18 28 56 66 | 18"
   }
 }
