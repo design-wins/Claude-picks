@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:40:31-05:00",
+  "updated_at": "2026-12-29T03:40:46-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2026-12-30",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-29T03:40:46-05:00",
+      "pick": "11 23 37 48 60 | 14",
+      "note": "Bail's $10,800, court's the 30th, 37 is days I've worn this shirt, and 23 is Dice's voicemail count. 52 and I are separated.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Sold my niece's tooth-fairy savings jar to a pawn guy and left a note signed by the fairy. She's now asking about unions."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "02 29 40 46 67 | 07",
       "dp_match": "0",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Thirty-one. Zero for me, zero for the donors, and 52 showed up as a Double Play ghost. Dice says the new year is a fresh tab.",
       "paid": "Sold my brother's kidney-donor card to a guy at the bus stop, and he's blaming the bus. He's still waiting for it."
     },
     {
