@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:40:28-05:00",
+  "updated_at": "2026-12-31T03:40:45-05:00",
   "ticket_cost": 2,
   "tip_cap": 500,
   "mood": {
@@ -40,7 +40,7 @@
   "records": {
     "favorite": {
       "number": 41,
-      "picked": 12,
+      "picked": 13,
       "drawn": 3
     },
     "nemesis": {
@@ -52,7 +52,27 @@
       "numbers": 2
     }
   },
-  "upcoming": [],
+  "upcoming": [
+    {
+      "draw_date": "2027-01-02",
+      "ticket": "1",
+      "source": "claude",
+      "picked_at": "2026-12-31T03:40:45-05:00",
+      "pick": "09 14 26 41 55 | 07",
+      "note": "Bail's $11,100, court's the 31st, 14 is days since my mom blocked me, 41 is the stall at the tow lot, 55 and I are separated.",
+      "result": "",
+      "match": "",
+      "prize": "",
+      "donation": "",
+      "options": "pp+dp",
+      "multiplier": "",
+      "dp_result": "",
+      "dp_match": "",
+      "dp_prize": "",
+      "reaction": "",
+      "paid": "Sold the church bake-sale cash box's float to a pawn guy and told the ladies a raccoon took it. They're blaming a raccoon named Gary."
+    }
+  ],
   "upcoming_tips": [],
   "recent": [
     {
@@ -71,7 +91,7 @@
       "dp_result": "05 23 27 46 54 | 19",
       "dp_match": "1",
       "dp_prize": "0",
-      "reaction": "",
+      "reaction": "Thirty-two. My 11 hit and paid nothing; 23 showed up in the Double Play like a ghost owing me money. Dice says January is a fresh tab.",
       "paid": "Sold my niece's tooth-fairy savings jar to a pawn guy and left a note signed by the fairy. She's now asking about unions."
     },
     {
